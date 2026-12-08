@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Flower Tower Defense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+    <div id="ui">
+      <div id="stats">
+        <span>Gold: <strong id="gold">150</strong></span>
+        <span>Lives: <strong id="lives">20</strong></span>
+        <span>Wave: <strong id="wave">1</strong> / 12</span>
+      </div>
+      <div id="towers">
+        <button class="tower-btn" data-type="pansy" title="Pansy (1)">1: Pansy<br>50g Fast</button>
+        <button class="tower-btn" data-type="sunflower" title="Sunflower (2)">2: Sunflower<br>100g Medium</button>
+        <button class="tower-btn" data-type="rose" title="Rose (3)">3: Rose<br>150g Armor</button>
+        <button class="tower-btn" data-type="gayfeather" title="Gayfeather (4)">4: Gayfeather<br>200g Splash</button>
+      </div>
+      <div id="controls">
+        <button id="startWave">Start Wave</button>
+        <button id="upgrade">Upgrade Selected</button>
+        <button id="sell">Sell Selected</button>
+        <button id="restart">Restart</button>
+      </div>
+      <div id="info">Click empty grass to place tower. Select tower to upgrade/sell. Hotkeys 1-4.</div>
+    </div>
+    <div id="overlay" class="hidden">
+      <div id="overlay-content">
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-msg"></p>
+        <button id="overlay-restart">Play Again</button>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
